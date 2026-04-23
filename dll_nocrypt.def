@@ -1,0 +1,13 @@
+EXPORTS
+  MAROpenArchive
+  MAROpenArchiveEx
+  MARCloseArchive
+  MARReadHeader
+  MARReadHeaderEx
+  MARProcessFile
+  MARProcessFileW
+  MARSetCallback
+  MARSetChangeVolProc
+  MARSetProcessDataProc
+;  MARSetPassword
+  MARGetDllVersion
